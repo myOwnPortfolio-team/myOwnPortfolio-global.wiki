@@ -5,6 +5,10 @@
   * [Liste des modules](https://github.com/myOwnPortfolio-team/myOwnPortfolio-global/wiki/Core-liste-des-modules)
   * [Déploiement](https://github.com/myOwnPortfolio-team/myOwnPortfolio-global/wiki/Core-déploiement)
   * [Librairies externes](https://github.com/myOwnPortfolio-team/myOwnPortfolio-global/wiki/Core-librairies-utilisées)
+
 * [Editor repository](https://github.com/myOwnPortfolio-team/myOwnPortfolio-global/wiki/editor-repository)
+  * [Installation](https://github.com/myOwnPortfolio-team/myOwnPortfolio-global/wiki/editor-installation)
+
 * [Server repository](https://github.com/myOwnPortfolio-team/myOwnPortfolio-global/wiki/server-repository)
-* [Backlog]()
+* [Choix technologique](https://github.com/myOwnPortfolio-team/myOwnPortfolio-global/wiki/choix-technologique)
+* [Backlog](https://github.com/myOwnPortfolio-team/myOwnPortfolio-global/wiki/backlog
