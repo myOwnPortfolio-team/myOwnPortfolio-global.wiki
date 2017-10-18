@@ -7,6 +7,7 @@
   * [Librairies externes](https://github.com/myOwnPortfolio-team/myOwnPortfolio-global/wiki/Core-librairies-utilisées)
 * [Editor repository](https://github.com/myOwnPortfolio-team/myOwnPortfolio-global/wiki/editor-repository)
   * [Installation](https://github.com/myOwnPortfolio-team/myOwnPortfolio-global/wiki/editor-installation)
+  * [Maquettes](https://www.figma.com/proto/Y7y5nLofqUgkcL47BdjzbShS/MyOwnPortfolioEditor?node-id=25%3A2&scaling=contain)
+  * [Backlog](https://github.com/myOwnPortfolio-team/myOwnPortfolio-global/wiki/editor-backlog)
 * [Server repository](https://github.com/myOwnPortfolio-team/myOwnPortfolio-global/wiki/server-repository)
 * [Choix technologique](https://github.com/myOwnPortfolio-team/myOwnPortfolio-global/wiki/choix-technologique)
-* [Backlog](https://github.com/myOwnPortfolio-team/myOwnPortfolio-global/wiki/backlog)
