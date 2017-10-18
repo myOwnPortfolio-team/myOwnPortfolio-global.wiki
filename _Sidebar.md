@@ -1,0 +1,1 @@
+* [Core](https://github.com/myOwnPortfolio-team/myOwnPortfolio-global/wiki/core-repository)
