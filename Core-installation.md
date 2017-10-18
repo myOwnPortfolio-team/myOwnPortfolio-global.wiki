@@ -42,7 +42,7 @@ $ docker start $container_name -d
 (avec `$container_name` valant `compile_myownportfolio` ou `start_server_myownportfolio`).
 
 #### Note
-L'image [docker utilisée](https://hub.docker.com/r/macbootglass/myownportfolio/) est disponible [ici](./etc/Dockerfile) et peut être construite localement par le biais de la commande suivante:
+L'image [docker utilisée](https://hub.docker.com/r/macbootglass/myownportfolio/) est disponible [ici](etc/Dockerfile) et peut être construite localement par le biais de la commande suivante:
 ```bash
 $ docker build ./etc/Dockerfile/Dockerfile -t macbootglass/myownportfolio:latest
 ```
