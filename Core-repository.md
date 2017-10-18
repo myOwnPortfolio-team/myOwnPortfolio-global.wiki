@@ -8,8 +8,8 @@ Cliquez __[ici](https://macbootglass.github.io)__ afin de visualiser un exemple 
 Une présentation Reveal.js du projet est disponible __[ici](http://macbootglass-presentations.azurewebsites.net/presentations/myOwnPortfolio/#/)__.
 
 # Fonctionnement
-Le répertoire [app/config](./app/config) contient l'ensemble de la configuration des modules du site, et donc du site en lui même.
+Le répertoire [app/config](https://github.com/myOwnPortfolio-team/myOwnPortfolio-global/app/config) contient l'ensemble de la configuration des modules du site, et donc du site en lui même.
 
-C'est dans le fichier [app/config/modules_list.json](./app/config/modules_list.json) que sont spécifiés tous les modules utilisés, ainsi que les liens vers leurs fichiers de configuration.
+C'est dans le fichier [app/config/modules_list.json](https://github.com/myOwnPortfolio-team/myOwnPortfolio-global/app/config/modules_list.json) que sont spécifiés tous les modules utilisés, ainsi que les liens vers leurs fichiers de configuration.
 
 Il est important de noter que tous les fichiers JSON utilisés doivent répondre à un schéma JSON prédéfini (utilisation des normes [suivantes](http://json-schema.org/examples.html)). Vous pouvez en consulter la liste [ici](https://myownportfolio-team.github.io/myOwnPortfolio-core/docs/json_schema/index.html).
