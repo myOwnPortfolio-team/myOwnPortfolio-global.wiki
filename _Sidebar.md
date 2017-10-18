@@ -1,7 +1,7 @@
 * [Core repository](https://github.com/myOwnPortfolio-team/myOwnPortfolio-global/wiki/core-repository)
   * [Installation](https://github.com/myOwnPortfolio-team/myOwnPortfolio-global/wiki/core-installation)
   * [Schémas JSON](https://myownportfolio-team.github.io/myOwnPortfolio-core/docs/json_schema/index.html)
-  * [Arborescence](https://github.com/myOwnPortfolio-team/myOwnPortfolio-global/docs/diagrams/package_diagram_v2.0.svg)
+  * [Diagramme de packages](https://github.com/myOwnPortfolio-team/myOwnPortfolio-core/blob/master/docs/diagrams/package_diagram_v2.0.svg)
   * [Liste des modules](https://github.com/myOwnPortfolio-team/myOwnPortfolio-global/wiki/Core-liste-des-modules)
   * [Déploiement](https://github.com/myOwnPortfolio-team/myOwnPortfolio-global/wiki/Core-déploiement)
   * [Librairies externes](https://github.com/myOwnPortfolio-team/myOwnPortfolio-global/wiki/Core-librairies-utilisées)
